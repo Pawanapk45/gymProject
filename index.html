@@ -1,0 +1,913 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="GroundZero Gym - Premium fitness facility with expert trainers, state-of-the-art equipment, and results-driven programming. Best gym with personal training and fitness classes.">
+<meta name="keywords" content="best gym, personal training, fitness classes, premium gym, strength training, HIIT classes">
+<title>GROUNDZERO GYM — Get Grounded. Get Strong.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+<!-- Custom Cursor -->
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- Preloader -->
+<div id="preloader">
+  <div class="preloader-logo">GZ</div>
+  <div class="preloader-bar"><div class="preloader-fill"></div></div>
+  <div class="preloader-text">Loading Your Training Ground</div>
+</div>
+
+<!-- Notification -->
+<div class="notif" id="notif">
+  <i class="fas fa-check-circle"></i>
+  <span id="notif-text">Message sent successfully!</span>
+</div>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" id="lightboxClose"><i class="fas fa-times"></i></button>
+  <img src="" alt="" class="lightbox-img" id="lightboxImg">
+</div>
+
+<!-- Navbar -->
+<nav id="navbar">
+  <a href="#" class="nav-logo">
+    <div class="nav-logo-icon"><i class="fas fa-dumbbell"></i></div>
+    GROUND<span class="accent">ZERO</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#facilities">Facilities</a></li>
+    <li><a href="#classes">Classes</a></li>
+    <li><a href="#schedule">Schedule</a></li>
+    <li><a href="#membership">Pricing</a></li>
+    <li><a href="#trainers">Trainers</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a href="#membership" class="nav-cta">Free Trial</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- Mobile Nav -->
+<div class="mobile-nav" id="mobileNav">
+  <button class="mobile-close" id="mobileClose"><i class="fas fa-times"></i></button>
+  <a href="#about" onclick="closeMobileNav()">About</a>
+  <a href="#facilities" onclick="closeMobileNav()">Facilities</a>
+  <a href="#classes" onclick="closeMobileNav()">Classes</a>
+  <a href="#schedule" onclick="closeMobileNav()">Schedule</a>
+  <a href="#membership" onclick="closeMobileNav()">Pricing</a>
+  <a href="#trainers" onclick="closeMobileNav()">Trainers</a>
+  <a href="#contact" onclick="closeMobileNav()">Contact</a>
+</div>
+
+<!-- ===== HERO ===== -->
+<section id="hero">
+  <div class="hero-video-bg" id="heroBg"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <div class="hero-eyebrow">Est. 2018 · Premium Training Facility</div>
+    <h1 class="hero-title">
+      <span>Get Grounded.</span>
+      <span class="green-line">Get Strong.</span>
+    </h1>
+    <p class="hero-sub">Your Premium Training Ground Awaits</p>
+    <div class="hero-btns">
+      <a href="#membership" class="btn-primary">
+        <i class="fas fa-bolt"></i> Free Trial
+      </a>
+      <a href="#membership" class="btn-secondary">
+        <i class="fas fa-crown"></i> View Membership
+      </a>
+    </div>
+  </div>
+  <div class="scroll-indicator">
+    <div class="scroll-arrow"></div>
+  </div>
+  <div class="hero-stats-bar">
+    <div class="hero-stat-item">
+      <div class="hero-stat-icon"><i class="fas fa-users"></i></div>
+      <div>
+        <div class="hero-stat-num">500+</div>
+        <div class="hero-stat-label">Active Members</div>
+      </div>
+    </div>
+    <div class="hero-stat-item">
+      <div class="hero-stat-icon"><i class="fas fa-user-tie"></i></div>
+      <div>
+        <div class="hero-stat-num">15+</div>
+        <div class="hero-stat-label">Expert Trainers</div>
+      </div>
+    </div>
+    <div class="hero-stat-item">
+      <div class="hero-stat-icon"><i class="fas fa-calendar-check"></i></div>
+      <div>
+        <div class="hero-stat-num">50+</div>
+        <div class="hero-stat-label">Weekly Classes</div>
+      </div>
+    </div>
+    <div class="hero-stat-item">
+      <div class="hero-stat-icon"><i class="fas fa-map-marker-alt"></i></div>
+      <div>
+        <div class="hero-stat-num">10K</div>
+        <div class="hero-stat-label">Sq Ft Facility</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section id="about">
+  <div class="about-grid">
+    <div class="about-visual reveal-left">
+      <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800&q=80" alt="GroundZero Gym interior" class="about-img-main">
+      <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=500&q=80" alt="Training" class="about-img-accent">
+      <div class="about-badge">
+        <div class="about-badge-num">7</div>
+        <div class="about-badge-label">Years of Excellence</div>
+      </div>
+    </div>
+    <div class="reveal-right">
+      <div class="section-label">Our Philosophy</div>
+      <h2 class="section-title">More Than Just a Gym.<br><span class="highlight">It's a Foundation.</span></h2>
+      <p class="section-desc">At GroundZero, we believe transformation starts from the ground up. Our state-of-the-art facility is designed to push your limits, build unshakeable strength, and forge a community of driven individuals who refuse to settle.</p>
+      <p class="section-desc" style="margin-top:12px">Whether you're a first-time lifter or a seasoned athlete — this is your training ground.</p>
+      <div class="feature-cards">
+        <div class="feature-card">
+          <div class="feature-card-front">
+            <div class="feature-icon"><i class="fas fa-dumbbell"></i></div>
+            <div class="feature-name">Equipment</div>
+          </div>
+          <div class="feature-card-back">
+            <div class="feature-desc-back">Premium commercial-grade equipment from top brands. Always maintained, always ready.</div>
+          </div>
+        </div>
+        <div class="feature-card">
+          <div class="feature-card-front">
+            <div class="feature-icon"><i class="fas fa-user-shield"></i></div>
+            <div class="feature-name">Trainers</div>
+          </div>
+          <div class="feature-card-back">
+            <div class="feature-desc-back">15+ certified coaches with expertise in strength, HIIT, yoga, and functional training.</div>
+          </div>
+        </div>
+        <div class="feature-card">
+          <div class="feature-card-front">
+            <div class="feature-icon"><i class="fas fa-fire"></i></div>
+            <div class="feature-name">Community</div>
+          </div>
+          <div class="feature-card-back">
+            <div class="feature-desc-back">Join 500+ members who push each other every single day. Results happen together.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FACILITIES ===== -->
+<section id="facilities">
+  <div class="facilities-header reveal">
+    <div class="section-label">Premium Facilities</div>
+    <h2 class="section-title">Explore Our <span class="highlight-green">Training Zones</span></h2>
+    <p class="section-desc" style="margin: 16px auto 0">10,000 sq ft of purpose-built training space. Every zone engineered for one thing: results.</p>
+  </div>
+  <div class="facilities-grid">
+    <div class="facility-card reveal" style="transition-delay:0.1s">
+      <div class="facility-bg" style="background-image:url('https://images.unsplash.com/photo-1534367610401-9f5ed68180aa?w=1000&q=80')"></div>
+      <div class="facility-info">
+        <div class="facility-name">Free Weights Zone</div>
+        <div class="facility-tag">Strength Training</div>
+      </div>
+      <div class="facility-hover-label"><span>LIFT HEAVY</span></div>
+    </div>
+    <div class="facility-card reveal" style="transition-delay:0.2s">
+      <div class="facility-bg" style="background-image:url('https://images.unsplash.com/photo-1518611012118-696072aa579a?w=800&q=80')"></div>
+      <div class="facility-info">
+        <div class="facility-name">Cardio Theater</div>
+        <div class="facility-tag">Endurance</div>
+      </div>
+      <div class="facility-hover-label"><span>WATCH & BURN</span></div>
+    </div>
+    <div class="facility-card reveal" style="transition-delay:0.3s">
+      <div class="facility-bg" style="background-image:url('https://images.unsplash.com/photo-1599058917212-d750089bc07e?w=800&q=80')"></div>
+      <div class="facility-info">
+        <div class="facility-name">Functional Turf</div>
+        <div class="facility-tag">Athletic Training</div>
+      </div>
+      <div class="facility-hover-label"><span>TRAIN LIKE AN ATHLETE</span></div>
+    </div>
+    <div class="facility-card reveal" style="transition-delay:0.4s">
+      <div class="facility-bg" style="background-image:url('https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=800&q=80')"></div>
+      <div class="facility-info">
+        <div class="facility-name">Yoga Studio</div>
+        <div class="facility-tag">Mindfulness</div>
+      </div>
+      <div class="facility-hover-label"><span>FIND YOUR ZEN</span></div>
+    </div>
+    <div class="facility-card reveal" style="transition-delay:0.5s">
+      <div class="facility-bg" style="background-image:url('https://images.unsplash.com/photo-1511688878353-3a2f5be94cd7?w=800&q=80')"></div>
+      <div class="facility-info">
+        <div class="facility-name">Recovery Lounge</div>
+        <div class="facility-tag">Regeneration</div>
+      </div>
+      <div class="facility-hover-label"><span>RELAX & RECOVER</span></div>
+    </div>
+    <div class="facility-card reveal" style="transition-delay:0.6s">
+      <div class="facility-bg" style="background-image:url('https://images.unsplash.com/photo-1505576399279-565b52d4ac71?w=800&q=80')"></div>
+      <div class="facility-info">
+        <div class="facility-name">Fuel Bar</div>
+        <div class="facility-tag">Nutrition</div>
+      </div>
+      <div class="facility-hover-label"><span>REFUEL RIGHT</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== STATS ===== -->
+<section id="stats">
+  <div class="stats-grid">
+    <div class="stat-item reveal">
+      <div class="stat-number"><span class="counter" data-target="500">0</span><span class="stat-suffix">+</span></div>
+      <div class="stat-label">Active Members</div>
+    </div>
+    <div class="stat-item reveal" style="transition-delay:0.15s">
+      <div class="stat-number"><span class="counter" data-target="15">0</span><span class="stat-suffix">+</span></div>
+      <div class="stat-label">Expert Trainers</div>
+    </div>
+    <div class="stat-item reveal" style="transition-delay:0.3s">
+      <div class="stat-number"><span class="counter" data-target="50">0</span><span class="stat-suffix">+</span></div>
+      <div class="stat-label">Weekly Classes</div>
+    </div>
+    <div class="stat-item reveal" style="transition-delay:0.45s">
+      <div class="stat-number"><span class="counter" data-target="10000">0</span></div>
+      <div class="stat-label">Sq Ft Facility</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CLASSES ===== -->
+<section id="classes">
+  <div class="classes-layout" style="max-width:1200px;margin:0 auto">
+    <div class="classes-text">
+      <div class="section-label reveal">Training Programs</div>
+      <h2 class="section-title reveal">Classes Built for <span class="highlight">Champions</span></h2>
+      <p class="section-desc reveal">Every class is designed by elite coaches to deliver maximum results. Pick your weapon.</p>
+      <a href="#schedule" class="btn-primary reveal" style="display:inline-flex;margin-top:32px">
+        <i class="fas fa-calendar-alt"></i> View Schedule
+      </a>
+    </div>
+    <div class="classes-grid">
+      <div class="class-card reveal" style="transition-delay:0.1s">
+        <div class="class-emoji">⚡</div>
+        <div class="class-name">HIIT Blitz</div>
+        <div class="class-meta">
+          <span class="class-badge badge-red">High Intensity</span>
+          <span class="class-badge badge-blue">45 min</span>
+          <span class="class-badge badge-green">600 kcal</span>
+        </div>
+        <p class="class-desc">Maximum output, minimum rest. Torch fat and build explosive power in this ultimate conditioning session.</p>
+      </div>
+      <div class="class-card reveal" style="transition-delay:0.2s">
+        <div class="class-emoji">🏋️</div>
+        <div class="class-name">Powerlifting</div>
+        <div class="class-meta">
+          <span class="class-badge badge-blue">Strength</span>
+          <span class="class-badge badge-blue">60 min</span>
+          <span class="class-badge badge-red">Intermediate</span>
+        </div>
+        <p class="class-desc">Master the squat, bench, and deadlift under the guidance of certified strength coaches. Get serious.</p>
+      </div>
+      <div class="class-card reveal" style="transition-delay:0.3s">
+        <div class="class-emoji">🧘</div>
+        <div class="class-name">Power Yoga</div>
+        <div class="class-meta">
+          <span class="class-badge badge-green">Flexibility</span>
+          <span class="class-badge badge-blue">60 min</span>
+          <span class="class-badge badge-green">All Levels</span>
+        </div>
+        <p class="class-desc">Combine strength, balance, and mobility. The perfect complement to your heavy training days.</p>
+      </div>
+      <div class="class-card reveal" style="transition-delay:0.4s">
+        <div class="class-emoji">🔥</div>
+        <div class="class-name">Metcon</div>
+        <div class="class-meta">
+          <span class="class-badge badge-red">CrossFit</span>
+          <span class="class-badge badge-blue">50 min</span>
+          <span class="class-badge badge-red">Advanced</span>
+        </div>
+        <p class="class-desc">Functional movements at high intensity. Test your limits with WODs programmed for elite performance.</p>
+      </div>
+      <div class="class-card reveal" style="transition-delay:0.5s">
+        <div class="class-emoji">🚴</div>
+        <div class="class-name">Spin Cycle</div>
+        <div class="class-meta">
+          <span class="class-badge badge-blue">Cardio</span>
+          <span class="class-badge badge-blue">45 min</span>
+          <span class="class-badge badge-green">All Levels</span>
+        </div>
+        <p class="class-desc">Ride to the beat. Indoor cycling that feels like a party but trains like a champion.</p>
+      </div>
+      <div class="class-card reveal" style="transition-delay:0.6s">
+        <div class="class-emoji">🥊</div>
+        <div class="class-name">Boxing Cardio</div>
+        <div class="class-meta">
+          <span class="class-badge badge-red">Combat</span>
+          <span class="class-badge badge-blue">60 min</span>
+          <span class="class-badge badge-green">500 kcal</span>
+        </div>
+        <p class="class-desc">Punch your way fit. Learn technique while destroying calories and building core strength.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SCHEDULE ===== -->
+<section id="schedule">
+  <div class="schedule-wrap">
+    <div class="schedule-header">
+      <div>
+        <div class="section-label reveal">Weekly Schedule</div>
+        <h2 class="section-title reveal">Book Your <span class="highlight">Next Session</span></h2>
+      </div>
+      <div class="days-tabs reveal">
+        <button class="day-tab active" onclick="setDay(this,'mon')">Mon</button>
+        <button class="day-tab" onclick="setDay(this,'tue')">Tue</button>
+        <button class="day-tab" onclick="setDay(this,'wed')">Wed</button>
+        <button class="day-tab" onclick="setDay(this,'thu')">Thu</button>
+        <button class="day-tab" onclick="setDay(this,'fri')">Fri</button>
+        <button class="day-tab" onclick="setDay(this,'sat')">Sat</button>
+        <button class="day-tab" onclick="setDay(this,'sun')">Sun</button>
+      </div>
+    </div>
+    <div class="schedule-grid" id="scheduleGrid">
+      <!-- Filled by JS -->
+    </div>
+  </div>
+</section>
+
+<!-- ===== MEMBERSHIP ===== -->
+<section id="membership">
+  <div class="pricing-header">
+    <div class="section-label reveal">Membership Plans</div>
+    <h2 class="section-title reveal">Choose Your <span class="highlight">Foundation</span></h2>
+    <p class="section-desc reveal" style="margin: 0 auto; text-align:center">No hidden fees. No lock-ins on Day Pass. Just pure training value.</p>
+  </div>
+  <div class="pricing-grid">
+    <div class="pricing-card reveal" style="transition-delay:0.1s">
+      <div class="pricing-plan">Starter</div>
+      <div class="pricing-name">Day Pass</div>
+      <div class="pricing-price">
+        <div class="price-amount"><span class="price-currency">$</span>15</div>
+        <div class="price-period">per visit</div>
+      </div>
+      <ul class="pricing-features">
+        <li><i class="fas fa-check"></i> Full Gym Access</li>
+        <li><i class="fas fa-check"></i> Locker Room Access</li>
+        <li><i class="fas fa-check"></i> 1 Group Class</li>
+        <li class="disabled"><i class="fas fa-times"></i> Personal Trainer</li>
+        <li class="disabled"><i class="fas fa-times"></i> Guest Passes</li>
+        <li class="disabled"><i class="fas fa-times"></i> Recovery Lounge</li>
+      </ul>
+      <button class="btn-plan btn-plan-outline" onclick="showNotif('Day Pass selected! Redirecting to checkout...')">Buy Now</button>
+    </div>
+    <div class="pricing-card featured reveal" style="transition-delay:0.2s">
+      <div class="pricing-badge">Best Value</div>
+      <div class="pricing-plan">Monthly</div>
+      <div class="pricing-name">Foundation</div>
+      <div class="pricing-price">
+        <div class="price-amount"><span class="price-currency">$</span>79</div>
+        <div class="price-period">per month · cancel anytime</div>
+      </div>
+      <ul class="pricing-features">
+        <li><i class="fas fa-check"></i> Unlimited Gym Access</li>
+        <li><i class="fas fa-check"></i> All Group Classes</li>
+        <li><i class="fas fa-check"></i> 1 PT Session/month</li>
+        <li><i class="fas fa-check"></i> Locker + Towel Service</li>
+        <li><i class="fas fa-check"></i> 2 Guest Passes/month</li>
+        <li class="disabled"><i class="fas fa-times"></i> Recovery Lounge</li>
+      </ul>
+      <button class="btn-plan btn-plan-primary" onclick="showNotif('Foundation Plan selected! Redirecting to checkout...')">Join Now</button>
+    </div>
+    <div class="pricing-card reveal" style="transition-delay:0.3s">
+      <div class="pricing-plan">Premium</div>
+      <div class="pricing-name">Ground Control</div>
+      <div class="pricing-price">
+        <div class="price-amount"><span class="price-currency">$</span>149</div>
+        <div class="price-period">per month · all-inclusive</div>
+      </div>
+      <ul class="pricing-features">
+        <li><i class="fas fa-check"></i> Everything in Foundation</li>
+        <li><i class="fas fa-check"></i> Unlimited PT Sessions</li>
+        <li><i class="fas fa-check"></i> Recovery Lounge Access</li>
+        <li><i class="fas fa-check"></i> Nutrition Consultation</li>
+        <li><i class="fas fa-check"></i> 5 Guest Passes/month</li>
+        <li><i class="fas fa-check"></i> Priority Class Booking</li>
+      </ul>
+      <button class="btn-plan btn-plan-outline" onclick="showNotif('Ground Control Plan selected! Welcome to premium...')">Go Premium</button>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TRAINERS ===== -->
+<section id="trainers">
+  <div style="max-width:1200px;margin:0 auto">
+    <div class="trainers-header">
+      <div class="section-label reveal">Our Team</div>
+      <h2 class="section-title reveal">Elite <span class="highlight-green">Coaches</span></h2>
+      <p class="section-desc reveal">Certified, passionate, and obsessed with your progress.</p>
+    </div>
+    <div class="trainers-grid">
+      <div class="trainer-card reveal" style="transition-delay:0.1s">
+        <img src="https://images.unsplash.com/photo-1571731956672-f2b94d7dd0cb?w=500&q=80" alt="Marcus Reed" class="trainer-img">
+        <div class="trainer-info">
+          <div class="trainer-name">Marcus Reed</div>
+          <div class="trainer-role">Head Strength Coach</div>
+        </div>
+        <div class="trainer-hover">
+          <span class="trainer-cert">CSCS · NSCA Certified</span>
+          <p style="font-size:12px;color:rgba(255,255,255,0.8);text-align:center">Powerlifting specialist with 12 years experience coaching competitive athletes.</p>
+          <div class="trainer-social">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+          </div>
+          <button class="btn-book-session" onclick="showNotif('Session with Marcus booked! Check your email.')">Book Session</button>
+        </div>
+      </div>
+      <div class="trainer-card reveal" style="transition-delay:0.2s">
+        <img src="https://images.unsplash.com/photo-1594381898411-846e7d193883?w=500&q=80" alt="Aisha Patel" class="trainer-img">
+        <div class="trainer-info">
+          <div class="trainer-name">Aisha Patel</div>
+          <div class="trainer-role">HIIT & Yoga Specialist</div>
+        </div>
+        <div class="trainer-hover">
+          <span class="trainer-cert">RYT-500 · NASM-CPT</span>
+          <p style="font-size:12px;color:rgba(255,255,255,0.8);text-align:center">Combines high-intensity training with mindful movement for full-body transformation.</p>
+          <div class="trainer-social">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+          </div>
+          <button class="btn-book-session" onclick="showNotif('Session with Aisha booked! Check your email.')">Book Session</button>
+        </div>
+      </div>
+      <div class="trainer-card reveal" style="transition-delay:0.3s">
+        <img src="https://images.unsplash.com/photo-1567013127542-490d757e51fc?w=500&q=80" alt="Carlos Mendez" class="trainer-img">
+        <div class="trainer-info">
+          <div class="trainer-name">Carlos Mendez</div>
+          <div class="trainer-role">Boxing & Cardio Coach</div>
+        </div>
+        <div class="trainer-hover">
+          <span class="trainer-cert">Former Pro Boxer</span>
+          <p style="font-size:12px;color:rgba(255,255,255,0.8);text-align:center">10-year professional boxing career turned fitness obsession. Technique + conditioning.</p>
+          <div class="trainer-social">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-tiktok"></i></a>
+          </div>
+          <button class="btn-book-session" onclick="showNotif('Session with Carlos booked! Check your email.')">Book Session</button>
+        </div>
+      </div>
+      <div class="trainer-card reveal" style="transition-delay:0.4s">
+        <img src="https://images.unsplash.com/photo-1548690312-e3b507d8c110?w=500&q=80" alt="Zoe Williams" class="trainer-img">
+        <div class="trainer-info">
+          <div class="trainer-name">Zoe Williams</div>
+          <div class="trainer-role">Nutrition & Recovery</div>
+        </div>
+        <div class="trainer-hover">
+          <span class="trainer-cert">CISSN · FMS Certified</span>
+          <p style="font-size:12px;color:rgba(255,255,255,0.8);text-align:center">Sports nutritionist who makes food your biggest advantage. Fueling champions since 2015.</p>
+          <div class="trainer-social">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-linkedin"></i></a>
+          </div>
+          <button class="btn-book-session" onclick="showNotif('Session with Zoe booked! Check your email.')">Book Session</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TESTIMONIALS ===== -->
+<section id="testimonials">
+  <div class="testimonials-wrap">
+    <div class="testimonials-header">
+      <div class="section-label reveal">Member Stories</div>
+      <h2 class="section-title reveal">Results That <span class="highlight">Speak Loud</span></h2>
+    </div>
+    <div class="testimonials-grid">
+      <div class="testi-card reveal" style="transition-delay:0.1s">
+        <p class="testi-text">"I've tried 5 gyms in this city. GroundZero is on another level. The equipment, the coaches, the vibe — everything pushes you to be better. I lost 28 lbs in 4 months."</p>
+        <div class="testi-author">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80" alt="Jordan" class="testi-avatar">
+          <div>
+            <div class="testi-name">Jordan T.</div>
+            <div class="testi-since">Member since 2022</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card reveal" style="transition-delay:0.2s">
+        <p class="testi-text">"The HIIT classes alone are worth the membership. Aisha pushes you beyond what you think is possible. I hit my first pull-up at age 43. This place is magic."</p>
+        <div class="testi-author">
+          <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&q=80" alt="Sandra" class="testi-avatar">
+          <div>
+            <div class="testi-name">Sandra K.</div>
+            <div class="testi-since">Member since 2021</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card reveal" style="transition-delay:0.3s">
+        <p class="testi-text">"Marcus transformed my deadlift in 8 weeks. I went from 135 to 315 lbs with perfect form. The strength coaching program here is elite. Nothing else compares."</p>
+        <div class="testi-author">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&q=80" alt="Ryan" class="testi-avatar">
+          <div>
+            <div class="testi-name">Ryan M.</div>
+            <div class="testi-since">Member since 2023</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== BLOG ===== -->
+<section id="blog">
+  <div style="max-width:1200px;margin:0 auto">
+    <div>
+      <div class="section-label reveal">Knowledge Base</div>
+      <h2 class="section-title reveal">From the <span class="highlight">Training Floor</span></h2>
+    </div>
+    <div class="blog-grid">
+      <a href="#" class="blog-card reveal" style="transition-delay:0.1s">
+        <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=600&q=80" alt="Nutrition" class="blog-img">
+        <div class="blog-body">
+          <span class="blog-cat">Nutrition</span>
+          <div class="blog-title">The Pre-Workout Meal Blueprint: Fuel Like an Athlete</div>
+          <p class="blog-excerpt">What you eat 90 minutes before training can make or break your session. Here's the science-backed protocol...</p>
+          <div class="blog-meta">
+            <span><i class="far fa-clock"></i> 5 min read</span>
+            <span><i class="far fa-calendar"></i> Mar 8, 2026</span>
+          </div>
+        </div>
+      </a>
+      <a href="#" class="blog-card reveal" style="transition-delay:0.2s">
+        <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?w=600&q=80" alt="Strength" class="blog-img">
+        <div class="blog-body">
+          <span class="blog-cat">Workouts</span>
+          <div class="blog-title">Progressive Overload: The Only Rule You Need to Break PRs</div>
+          <p class="blog-excerpt">If you're not getting stronger every month, your program isn't working. Here's how to fix it with progressive overload...</p>
+          <div class="blog-meta">
+            <span><i class="far fa-clock"></i> 7 min read</span>
+            <span><i class="far fa-calendar"></i> Mar 5, 2026</span>
+          </div>
+        </div>
+      </a>
+      <a href="#" class="blog-card reveal" style="transition-delay:0.3s">
+        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&q=80" alt="Recovery" class="blog-img">
+        <div class="blog-body">
+          <span class="blog-cat">Recovery</span>
+          <div class="blog-title">Sleep is Your Superpower: The Athlete's Guide to Rest</div>
+          <p class="blog-excerpt">Elite athletes know it. Now science proves it. Your muscle is built while you sleep, not while you train...</p>
+          <div class="blog-meta">
+            <span><i class="far fa-clock"></i> 6 min read</span>
+            <span><i class="far fa-calendar"></i> Mar 2, 2026</span>
+          </div>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section id="contact">
+  <div class="contact-grid">
+    <div class="contact-form-wrap reveal-left">
+      <div class="section-label">Get in Touch</div>
+      <div class="form-title">Start Your Journey</div>
+      <div class="form-row">
+        <div class="form-group">
+          <label class="form-label">First Name</label>
+          <input type="text" class="form-input" placeholder="John" id="fname">
+        </div>
+        <div class="form-group">
+          <label class="form-label">Last Name</label>
+          <input type="text" class="form-input" placeholder="Smith" id="lname">
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label class="form-label">Email</label>
+          <input type="email" class="form-input" placeholder="john@email.com" id="email">
+        </div>
+        <div class="form-group">
+          <label class="form-label">Phone</label>
+          <input type="tel" class="form-input" placeholder="+1 (555) 000-0000" id="phone">
+        </div>
+      </div>
+      <div class="form-group">
+        <label class="form-label">I'm Interested In</label>
+        <select class="form-input" id="interest" style="cursor:none">
+          <option value="">Select an option...</option>
+          <option>Free Trial Pass</option>
+          <option>Monthly Membership</option>
+          <option>Personal Training</option>
+          <option>Group Classes</option>
+          <option>Corporate Package</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Message</label>
+        <textarea class="form-textarea" placeholder="Tell us about your fitness goals..." id="message"></textarea>
+      </div>
+      <button class="btn-submit" onclick="submitForm()">
+        <i class="fas fa-paper-plane" style="margin-right:10px"></i> Send Message
+      </button>
+    </div>
+    <div class="reveal-right">
+      <div class="contact-map">
+        <iframe 
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.215!2d-73.985!3d40.748!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDDCsDQ0JzUyLjgiTiA3M8KwNTknMDYuMCJX!5e0!3m2!1sen!2sus!4v1234567890"
+          width="100%" height="100%" style="border:0;" loading="lazy" allowfullscreen
+          title="GroundZero Gym Location">
+        </iframe>
+      </div>
+      <div class="contact-card">
+        <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+        <div class="contact-detail">
+          <h4>Address</h4>
+          <p>123 Iron District, Industrial Row<br>New York, NY 10001</p>
+        </div>
+      </div>
+      <div class="contact-card">
+        <div class="contact-icon"><i class="fas fa-clock"></i></div>
+        <div class="contact-detail">
+          <h4>Hours</h4>
+          <p>Mon–Fri: 5:00 AM – 11:00 PM<br>Sat–Sun: 6:00 AM – 10:00 PM</p>
+        </div>
+      </div>
+      <div class="contact-card">
+        <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+        <div class="contact-detail">
+          <h4>Phone</h4>
+          <p><a href="tel:+12125550192" style="color:var(--blue);text-decoration:none">+1 (212) 555-0192</a></p>
+        </div>
+      </div>
+      <a href="https://wa.me/12125550192" class="whatsapp-btn" target="_blank">
+        <i class="fab fa-whatsapp" style="font-size:20px"></i>
+        Chat on WhatsApp
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CTA STRIP ===== -->
+<section id="cta-strip">
+  <div class="cta-content">
+    <h2 class="cta-title reveal">Your <span style="color:var(--blue)">Transformation</span><br>Starts Today</h2>
+    <p class="cta-sub reveal">First week FREE. No credit card required. Just show up.</p>
+    <div class="cta-buttons reveal">
+      <a href="#membership" class="btn-primary"><i class="fas fa-bolt"></i> Claim Free Trial</a>
+      <a href="#contact" class="btn-secondary"><i class="fas fa-phone-alt"></i> Talk to a Coach</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="footer-logo">
+        <div class="nav-logo-icon"><i class="fas fa-dumbbell"></i></div>
+        GROUND<span>ZERO</span>
+      </div>
+      <p class="footer-desc">A premium training facility engineered for people who take their fitness seriously. Get Grounded. Get Strong.</p>
+      <div class="footer-social">
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+        <a href="#"><i class="fab fa-tiktok"></i></a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul class="footer-links">
+        <li><a href="#about"><i class="fas fa-chevron-right"></i> About Us</a></li>
+        <li><a href="#facilities"><i class="fas fa-chevron-right"></i> Facilities</a></li>
+        <li><a href="#classes"><i class="fas fa-chevron-right"></i> Classes</a></li>
+        <li><a href="#schedule"><i class="fas fa-chevron-right"></i> Schedule</a></li>
+        <li><a href="#trainers"><i class="fas fa-chevron-right"></i> Trainers</a></li>
+        <li><a href="#blog"><i class="fas fa-chevron-right"></i> Blog</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Membership</h4>
+      <ul class="footer-links">
+        <li><a href="#membership"><i class="fas fa-chevron-right"></i> Day Pass</a></li>
+        <li><a href="#membership"><i class="fas fa-chevron-right"></i> Foundation Plan</a></li>
+        <li><a href="#membership"><i class="fas fa-chevron-right"></i> Ground Control</a></li>
+        <li><a href="#membership"><i class="fas fa-chevron-right"></i> Corporate Plans</a></li>
+        <li><a href="#membership"><i class="fas fa-chevron-right"></i> Student Discount</a></li>
+        <li><a href="#membership"><i class="fas fa-chevron-right"></i> Free Trial</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Hours</h4>
+      <ul class="footer-hours footer-links">
+        <li>Monday <span>5AM – 11PM</span></li>
+        <li>Tuesday <span>5AM – 11PM</span></li>
+        <li>Wednesday <span>5AM – 11PM</span></li>
+        <li>Thursday <span>5AM – 11PM</span></li>
+        <li>Friday <span>5AM – 11PM</span></li>
+        <li>Saturday <span>6AM – 10PM</span></li>
+        <li>Sunday <span>6AM – 10PM</span></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p class="footer-copy">© 2026 GroundZero Gym. All rights reserved. Built with ❤️ for <a href="#">champions</a>.</p>
+    <p class="footer-copy"><a href="#">Privacy Policy</a> · <a href="#">Terms</a> · <a href="#">Sitemap</a></p>
+  </div>
+</footer>
+
+<script>
+// ===== CURSOR =====
+const cursor = document.getElementById('cursor');
+const cursorRing = document.getElementById('cursorRing');
+let mx = 0, my = 0, rx = 0, ry = 0;
+document.addEventListener('mousemove', e => { mx = e.clientX; my = e.clientY; });
+function animCursor() {
+  cursor.style.left = mx + 'px'; cursor.style.top = my + 'px';
+  rx += (mx - rx) * 0.12; ry += (my - ry) * 0.12;
+  cursorRing.style.left = rx + 'px'; cursorRing.style.top = ry + 'px';
+  requestAnimationFrame(animCursor);
+}
+animCursor();
+document.querySelectorAll('a, button, .facility-card, .class-card, .trainer-card, .pricing-card, .testi-card, .blog-card').forEach(el => {
+  el.addEventListener('mouseenter', () => { cursor.classList.add('expand'); cursorRing.classList.add('expand'); });
+  el.addEventListener('mouseleave', () => { cursor.classList.remove('expand'); cursorRing.classList.remove('expand'); });
+});
+
+// ===== PRELOADER =====
+window.addEventListener('load', () => {
+  setTimeout(() => { document.getElementById('preloader').classList.add('hidden'); }, 2000);
+});
+
+// ===== NAVBAR =====
+const navbar = document.getElementById('navbar');
+window.addEventListener('scroll', () => {
+  navbar.classList.toggle('scrolled', window.scrollY > 60);
+});
+
+// ===== MOBILE NAV =====
+document.getElementById('hamburger').addEventListener('click', () => document.getElementById('mobileNav').classList.add('open'));
+document.getElementById('mobileClose').addEventListener('click', () => document.getElementById('mobileNav').classList.remove('open'));
+function closeMobileNav() { document.getElementById('mobileNav').classList.remove('open'); }
+
+// ===== PARALLAX HERO =====
+window.addEventListener('scroll', () => {
+  const bg = document.getElementById('heroBg');
+  if (bg) bg.style.transform = `scale(1.05) translateY(${window.scrollY * 0.3}px)`;
+});
+
+// ===== SCROLL REVEAL =====
+const reveals = document.querySelectorAll('.reveal, .reveal-left, .reveal-right');
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); } });
+}, { threshold: 0.1 });
+reveals.forEach(el => observer.observe(el));
+
+// ===== COUNTER ANIMATION =====
+const counters = document.querySelectorAll('.counter');
+const counterObs = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      const el = e.target;
+      const target = parseInt(el.dataset.target);
+      const duration = 1800;
+      const step = target / (duration / 16);
+      let current = 0;
+      const timer = setInterval(() => {
+        current += step;
+        if (current >= target) { current = target; clearInterval(timer); }
+        el.textContent = Math.floor(current).toLocaleString();
+      }, 16);
+      counterObs.unobserve(el);
+    }
+  });
+}, { threshold: 0.5 });
+counters.forEach(el => counterObs.observe(el));
+
+// ===== SCHEDULE =====
+const scheduleData = {
+  mon: [
+    { time: '6:00 AM', cls: 'HIIT Blitz', trainer: 'Aisha Patel', type: 'badge-red', duration: '45 min' },
+    { time: '8:00 AM', cls: 'Powerlifting', trainer: 'Marcus Reed', type: 'badge-blue', duration: '60 min' },
+    { time: '12:00 PM', cls: 'Power Yoga', trainer: 'Aisha Patel', type: 'badge-green', duration: '60 min' },
+    { time: '6:00 PM', cls: 'Boxing Cardio', trainer: 'Carlos Mendez', type: 'badge-red', duration: '60 min' },
+    { time: '7:30 PM', cls: 'Metcon', trainer: 'Marcus Reed', type: 'badge-blue', duration: '50 min' },
+  ],
+  tue: [
+    { time: '5:30 AM', cls: 'Spin Cycle', trainer: 'Zoe Williams', type: 'badge-blue', duration: '45 min' },
+    { time: '9:00 AM', cls: 'Yoga Flow', trainer: 'Aisha Patel', type: 'badge-green', duration: '60 min' },
+    { time: '12:30 PM', cls: 'HIIT Blitz', trainer: 'Carlos Mendez', type: 'badge-red', duration: '45 min' },
+    { time: '5:00 PM', cls: 'Powerlifting', trainer: 'Marcus Reed', type: 'badge-blue', duration: '60 min' },
+    { time: '7:00 PM', cls: 'Boxing Cardio', trainer: 'Carlos Mendez', type: 'badge-red', duration: '60 min' },
+  ],
+  wed: [
+    { time: '6:00 AM', cls: 'Metcon', trainer: 'Marcus Reed', type: 'badge-blue', duration: '50 min' },
+    { time: '7:30 AM', cls: 'HIIT Blitz', trainer: 'Aisha Patel', type: 'badge-red', duration: '45 min' },
+    { time: '12:00 PM', cls: 'Spin Cycle', trainer: 'Zoe Williams', type: 'badge-blue', duration: '45 min' },
+    { time: '6:00 PM', cls: 'Power Yoga', trainer: 'Aisha Patel', type: 'badge-green', duration: '60 min' },
+  ],
+  thu: [
+    { time: '6:00 AM', cls: 'Powerlifting', trainer: 'Marcus Reed', type: 'badge-blue', duration: '60 min' },
+    { time: '9:00 AM', cls: 'Boxing Cardio', trainer: 'Carlos Mendez', type: 'badge-red', duration: '60 min' },
+    { time: '12:30 PM', cls: 'Yoga Flow', trainer: 'Aisha Patel', type: 'badge-green', duration: '60 min' },
+    { time: '5:30 PM', cls: 'HIIT Blitz', trainer: 'Aisha Patel', type: 'badge-red', duration: '45 min' },
+    { time: '7:00 PM', cls: 'Metcon', trainer: 'Marcus Reed', type: 'badge-blue', duration: '50 min' },
+  ],
+  fri: [
+    { time: '5:30 AM', cls: 'HIIT Blitz', trainer: 'Carlos Mendez', type: 'badge-red', duration: '45 min' },
+    { time: '8:00 AM', cls: 'Spin Cycle', trainer: 'Zoe Williams', type: 'badge-blue', duration: '45 min' },
+    { time: '12:00 PM', cls: 'Powerlifting', trainer: 'Marcus Reed', type: 'badge-blue', duration: '60 min' },
+    { time: '6:00 PM', cls: 'Boxing Cardio', trainer: 'Carlos Mendez', type: 'badge-red', duration: '60 min' },
+    { time: '7:30 PM', cls: 'Power Yoga', trainer: 'Aisha Patel', type: 'badge-green', duration: '60 min' },
+  ],
+  sat: [
+    { time: '7:00 AM', cls: 'Metcon Challenge', trainer: 'Marcus Reed', type: 'badge-blue', duration: '60 min' },
+    { time: '9:00 AM', cls: 'HIIT Blitz', trainer: 'Aisha Patel', type: 'badge-red', duration: '45 min' },
+    { time: '11:00 AM', cls: 'Community Yoga', trainer: 'Aisha Patel', type: 'badge-green', duration: '75 min' },
+    { time: '3:00 PM', cls: 'Boxing Masterclass', trainer: 'Carlos Mendez', type: 'badge-red', duration: '90 min' },
+  ],
+  sun: [
+    { time: '8:00 AM', cls: 'Yoga & Stretch', trainer: 'Aisha Patel', type: 'badge-green', duration: '60 min' },
+    { time: '10:00 AM', cls: 'Open Training', trainer: 'All Trainers', type: 'badge-blue', duration: 'Open' },
+    { time: '12:00 PM', cls: 'Spin Recovery', trainer: 'Zoe Williams', type: 'badge-blue', duration: '45 min' },
+  ],
+};
+function renderSchedule(day) {
+  const grid = document.getElementById('scheduleGrid');
+  const data = scheduleData[day] || [];
+  grid.innerHTML = data.map(item => `
+    <div class="schedule-item">
+      <div class="schedule-time">${item.time}</div>
+      <div>
+        <div class="schedule-class">${item.cls}</div>
+        <div class="schedule-trainer">${item.duration}</div>
+      </div>
+      <div><span class="class-badge ${item.type}">${item.type.replace('badge-','').toUpperCase()}</span></div>
+      <div class="schedule-trainer">${item.trainer}</div>
+      <button class="schedule-book" onclick="showNotif('${item.cls} booked for ${item.time}!')">&nbsp;Book&nbsp;</button>
+    </div>
+  `).join('');
+}
+function setDay(btn, day) {
+  document.querySelectorAll('.day-tab').forEach(t => t.classList.remove('active'));
+  btn.classList.add('active'); renderSchedule(day);
+}
+renderSchedule('mon');
+
+// ===== NOTIFICATION =====
+function showNotif(msg) {
+  const notif = document.getElementById('notif');
+  document.getElementById('notif-text').textContent = msg;
+  notif.classList.add('show');
+  setTimeout(() => notif.classList.remove('show'), 3500);
+}
+
+// ===== FORM =====
+function submitForm() {
+  const fname = document.getElementById('fname').value;
+  const email = document.getElementById('email').value;
+  if (!fname || !email) { showNotif('Please fill in your name and email!'); return; }
+  showNotif(`Welcome ${fname}! We'll reach out to ${email} shortly.`);
+  document.querySelectorAll('.form-input, .form-textarea').forEach(el => el.value = '');
+}
+
+// ===== LIGHTBOX (for facility cards) =====
+document.querySelectorAll('.facility-card').forEach(card => {
+  card.addEventListener('click', () => {
+    const bg = card.querySelector('.facility-bg');
+    const url = bg ? bg.style.backgroundImage.slice(5, -2) : '';
+    if (url) {
+      document.getElementById('lightboxImg').src = url;
+      document.getElementById('lightbox').classList.add('open');
+    }
+  });
+});
+document.getElementById('lightboxClose').addEventListener('click', () => {
+  document.getElementById('lightbox').classList.remove('open');
+});
+document.getElementById('lightbox').addEventListener('click', function(e) {
+  if (e.target === this) this.classList.remove('open');
+});
+</script>
+</body>
+</html>
